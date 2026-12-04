@@ -827,6 +827,10 @@ textarea {
   box-shadow: 0 8px 24px rgba(21, 22, 42, 0.09);
   text-decoration: none;
 }
+.category:hover h3,
+.category:focus-visible h3 {
+  color: var(--brand-dark);
+}
 .category p,
 .trust-grid p {
   color: var(--muted);
