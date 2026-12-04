@@ -14,7 +14,7 @@
     blocks: 'Блоки',
   };
 
-  // Общие функции.
+  // Общие функции
   const findProduct = (id) => products.find((product) => product.ID === id);
   const findLicense = (product, id) => product?.Licenses.find((license) => license.ID === id);
   const pageURL = (path = '') => new URL(path ? `${path}/index.html` : 'index.html', root);
@@ -95,7 +95,7 @@
     icon.setAttribute('aria-label', `Корзина, ${count} товаров`);
   }
 
-  // Главная страница.
+  // Главная страница
   function renderHome() {
     const platform = new URLSearchParams(location.search).get('platform') || '';
     const items = ['formflow', 'lumen', 'shield', 'turbina', 'atlas', 'gallery-pro']
@@ -108,7 +108,7 @@
     }
   }
 
-  // Поиск, фильтры и сортировка каталога.
+  // Поиск, фильтры и сортировка каталога
   function queryNumber(params, name, fallback) {
     const text = (params.get(name) || '').replace(/\s/g, '');
     const value = Number(text);
@@ -237,7 +237,7 @@
     }
   }
 
-  // Вкладки товара, галерея и лицензии.
+  // Вкладки товара, галерея и лицензии
   function renderProduct() {
     const product = findProduct(page.split('/')[1]);
     const params = new URLSearchParams(location.search);
@@ -290,7 +290,7 @@
     button.setAttribute('aria-pressed', String(favorite));
   }
 
-  // Корзина и демонстрационные покупки.
+  // Корзина и демонстрационные покупки
   function cartRows() {
     return Object.entries(load('cart', {})).map(([id, license]) => ({ id, license }));
   }
@@ -365,7 +365,7 @@
     else showNotice('Товар добавлен в корзину.', document.querySelector('#purchase'));
   }
 
-  // Формы кабинета. Пароли и файлы на сервер не отправляются.
+  // Формы кабинета
   function handleSubmit(event) {
     const form = event.target;
     if (!form.dataset.demoForm) return;
@@ -426,7 +426,7 @@
     }
   }
 
-  // Обычные ссылки и GET-формы обрабатывает браузер.
+  // Обычные ссылки
   function renderPage() {
     if (page === 'home') renderHome();
     else if (page === 'catalog') renderCatalog();
