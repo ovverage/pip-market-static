@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Pip Market — маркетплейс плагинов, тем и расширений для WordPress и Joomla."
+      name="description"
+    />
+    <title>Корзина — Pip Market</title>
+    <link href="../static/fonts.css" rel="stylesheet" />
+    <link href="../static/site.css" rel="stylesheet" />
+    <script defer src="../static/sticky-header.js"></script>
+    <script defer src="../static/data.js?v=2"></script>
+    <script defer src="../static/app.js?v=3"></script>
+  </head>
+  <body data-page="cart">
+    <a class="skip" href="#content">К содержанию</a>
+    <div class="site stack">
+      <header class="header panel">
+        <a aria-label="Pip Market — на главную" class="brand" href="../index.html">Pip Market</a>
+        <nav aria-label="Основное меню" class="top-nav">
+          <a href="../catalog/index.html">Каталог</a>
+          <a href="../catalog/index.html?platform=WordPress">WordPress</a>
+          <a href="../catalog/index.html?platform=Joomla">Joomla</a>
+          <a href="../author/index.html">Авторы</a>
+        </nav>
+        <form
+          action="../catalog/index.html"
+          aria-label="Поиск по каталогу"
+          class="top-search"
+          role="search"
+        >
+          <button aria-label="Найти" title="Найти" type="submit">
+            <img alt="" height="18" src="../static/search.svg" width="18" />
+          </button>
+          <input
+            aria-label="Поиск плагинов и тем"
+            maxlength="120"
+            name="q"
+            placeholder="Поиск плагинов и тем"
+            type="search"
+          />
+        </form>
+        <div class="header-actions">
+          <a
+            aria-label="Избранное"
+            class="icon-button"
+            href="../catalog/index.html?favorites=1"
+            title="Избранное"
+          >
+            <img alt="" height="20" src="../static/heart.svg" width="20" />
+          </a>
+          <a aria-label="Корзина" class="icon-button cart-icon" href="index.html" title="Корзина">
+            <img alt="" height="20" src="../static/cart.svg" width="20" />
+          </a>
+          <a class="button account" href="../seller/index.html">Демо-кабинет</a>
+          <a class="button primary sell" href="../seller/products/new/index.html">
+            <img alt="" height="18" src="../static/plus.svg" width="18" />
+            Продать товар
+          </a>
+        </div>
+      </header>
+      <main class="panel section stack" id="content">
+        <h1>Корзина</h1>
+        <p>Ваша корзина пока пуста.</p>
+        <div><a class="button primary" href="../catalog/index.html">В каталог</a></div>
+      </main>
+      <footer class="footer panel" id="support">
+        <div class="footer-columns">
+          <div class="flow">
+            <a class="brand" href="../index.html">Pip Market</a>
+            <p>Маркетплейс плагинов, тем и расширений для WordPress и Joomla.</p>
+            <a class="button primary" href="../seller/products/new/index.html">Стать автором</a>
+          </div>
+          <nav aria-label="Покупателям">
+            <b>Покупателям</b>
+            <a href="../catalog/index.html">Каталог</a>
+            <a href="../product/formflow/index.html#purchase">Как купить и выбрать лицензию</a>
+            <a href="../purchases/index.html">Мои покупки</a>
+          </nav>
+          <nav aria-label="Авторам">
+            <b>Авторам</b>
+            <a href="../seller/products/new/index.html">Как начать продавать</a>
+            <a href="../seller/products/new/index.html#readiness">Готовность к модерации</a>
+            <a href="../seller/index.html">Кабинет автора</a>
+          </nav>
+          <div class="flow">
+            <b>Связь</b>
+            <a href="mailto:support@plugo.kz">Написать в поддержку</a>
+            <span class="muted">Костанай, Казахстан</span>
+          </div>
+        </div>
+        <div class="footer-base"><small>© 2026 Pip Market</small></div>
+      </footer>
+    </div>
+  </body>
+</html>

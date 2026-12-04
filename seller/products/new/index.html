@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Pip Market — маркетплейс плагинов, тем и расширений для WordPress и Joomla."
+      name="description"
+    />
+    <title>Новый товар — Pip Market</title>
+    <link href="../../../static/fonts.css" rel="stylesheet" />
+    <link href="../../../static/site.css" rel="stylesheet" />
+    <script defer src="../../../static/sticky-header.js"></script>
+
+    <script defer src="../../../static/app.js?v=3"></script>
+  </head>
+  <body data-page="seller/products/new">
+    <a class="skip" href="#content">К содержанию</a>
+    <div class="site stack">
+      <header class="header panel">
+        <a aria-label="Pip Market — на главную" class="brand" href="../../../index.html">
+          Pip Market
+        </a>
+        <nav aria-label="Основное меню" class="top-nav">
+          <a href="../../../catalog/index.html">Каталог</a>
+          <a href="../../../catalog/index.html?platform=WordPress">WordPress</a>
+          <a href="../../../catalog/index.html?platform=Joomla">Joomla</a>
+          <a href="../../../author/index.html">Авторы</a>
+        </nav>
+        <form
+          action="../../../catalog/index.html"
+          aria-label="Поиск по каталогу"
+          class="top-search"
+          role="search"
+        >
+          <button aria-label="Найти" title="Найти" type="submit">
+            <img alt="" height="18" src="../../../static/search.svg" width="18" />
+          </button>
+          <input
+            aria-label="Поиск плагинов и тем"
+            maxlength="120"
+            name="q"
+            placeholder="Поиск плагинов и тем"
+            type="search"
+          />
+        </form>
+        <div class="header-actions">
+          <a
+            aria-label="Избранное"
+            class="icon-button"
+            href="../../../catalog/index.html?favorites=1"
+            title="Избранное"
+          >
+            <img alt="" height="20" src="../../../static/heart.svg" width="20" />
+          </a>
+          <a
+            aria-label="Корзина"
+            class="icon-button cart-icon"
+            href="../../../cart/index.html"
+            title="Корзина"
+          >
+            <img alt="" height="20" src="../../../static/cart.svg" width="20" />
+          </a>
+          <a class="button account" href="../../index.html">Демо-кабинет</a>
+          <a class="button primary sell" href="index.html">
+            <img alt="" height="18" src="../../../static/plus.svg" width="18" />
+            Продать товар
+          </a>
+        </div>
+      </header>
+      <div class="layout side-layout">
+        <aside aria-label="Навигация кабинета автора" class="side panel seller-menu">
+          <span class="side-heading">Кабинет автора</span>
+          <nav aria-label="Кабинет автора" class="side-nav">
+            <a href="../../index.html">
+              <span aria-hidden="true" class="nav-icon">
+                <svg><use href="../../../static/icons.svg#dashboard"></use></svg>
+              </span>
+              Обзор
+            </a>
+            <a aria-current="page" href="../../index.html#seller-products">
+              <span aria-hidden="true" class="nav-icon">
+                <svg><use href="../../../static/icons.svg#products"></use></svg>
+              </span>
+              Мои товары
+            </a>
+            <a href="../../index.html#sales">
+              <span aria-hidden="true" class="nav-icon">
+                <svg><use href="../../../static/icons.svg#sales"></use></svg>
+              </span>
+              Продажи
+            </a>
+            <a href="../../index.html#payout">
+              <span aria-hidden="true" class="nav-icon">
+                <svg><use href="../../../static/icons.svg#payouts"></use></svg>
+              </span>
+              Выплаты
+            </a>
+            <a href="../../index.html#reviews">
+              <span aria-hidden="true" class="nav-icon">☆</span>
+              Отзывы
+            </a>
+            <a href="../../../account/index.html">
+              <span aria-hidden="true" class="nav-icon">⚙</span>
+              Настройки аккаунта
+            </a>
+          </nav>
+          <div class="side-callout lilac">
+            <b>Правила модерации</b>
+            <p>Проверьте описание, ZIP-архив, скриншоты, совместимость и цену.</p>
+            <a href="#readiness">К списку требований</a>
+          </div>
+        </aside>
+        <main class="stack" id="content">
+          <section class="panel section flow editor-intro">
+            <nav aria-label="Хлебные крошки" class="breadcrumbs">
+              <a href="../../index.html">Кабинет</a>
+              <span>/</span>
+              <a href="../../index.html#seller-products">Мои товары</a>
+              <span>/</span>
+              <span>Новый товар</span>
+            </nav>
+            <h1>Новый товар</h1>
+            <p>Заполните карточку и загрузите архив. После отправки товар уйдёт на модерацию.</p>
+            <nav aria-label="Разделы формы" class="editor-steps">
+              <a href="#basics">
+                <span>1</span>
+                Основное
+              </a>
+              <a href="#files">
+                <span>2</span>
+                Файлы
+              </a>
+              <a href="#compatibility">
+                <span>3</span>
+                Совместимость
+              </a>
+              <a href="#price">
+                <span>4</span>
+                Цена
+              </a>
+            </nav>
+          </section>
+          <div class="layout editor-layout">
+            <form class="editor-form stack" data-demo-form="seller/products/new">
+              <section class="panel info-panel stack" id="basics">
+                <h2>1. Основное</h2>
+                <label class="field">
+                  Название
+                  <input
+                    maxlength="70"
+                    name="title"
+                    placeholder="Например, FormFlow — конструктор форм"
+                    required
+                    type="text"
+                  />
+                </label>
+                <fieldset class="flow">
+                  <legend>Платформа</legend>
+                  <div class="split-fields platform-picker">
+                    <label>
+                      <input checked name="platform" type="radio" value="WordPress" />
+                      <span class="tile-icon lilac">WP</span>
+                      <span>
+                        <b>WordPress</b>
+                        <small>Плагин, тема, блоки</small>
+                      </span>
+                    </label>
+                    <label>
+                      <input name="platform" type="radio" value="Joomla" />
+                      <span class="tile-icon orange">Jm</span>
+                      <span>
+                        <b>Joomla</b>
+                        <small>Расширение, шаблон</small>
+                      </span>
+                    </label>
+                  </div>
+                </fieldset>
+                <div class="split-fields">
+                  <label class="field">
+                    Тип товара
+                    <select name="type">
+                      <optgroup label="WordPress">
+                        <option selected>Плагин</option>
+                        <option>Тема</option>
+                        <option>Блоки</option>
+                      </optgroup>
+                      <optgroup label="Joomla">
+                        <option>Расширение</option>
+                        <option>Шаблон</option>
+                        <option>Модуль</option>
+                      </optgroup>
+                    </select>
+                  </label>
+                  <label class="field">
+                    Категория
+                    <select name="category">
+                      <option selected value="forms">Формы и заявки</option>
+                      <option value="seo">SEO</option>
+                      <option value="speed">Скорость</option>
+                      <option value="security">Безопасность</option>
+                      <option value="store">Магазин</option>
+                      <option value="other">Другое</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="field">
+                  <span class="spread">
+                    Краткое описание
+                    <small class="muted">До 160 символов</small>
+                  </span>
+                  <textarea
+                    maxlength="160"
+                    name="short"
+                    placeholder="Для чего нужен товар и какую задачу он решает"
+                    required
+                    rows="2"
+                  ></textarea>
+                </label>
+                <label class="field">
+                  Полное описание
+                  <textarea
+                    maxlength="9000"
+                    name="description"
+                    placeholder="Что делает товар, для кого он, как установить. Добавьте список возможностей."
+                    required
+                    rows="6"
+                  ></textarea>
+                </label>
+                <label class="field">
+                  Теги
+                  <input maxlength="180" name="tags" placeholder="формы, заявки, CRM" type="text" />
+                </label>
+              </section>
+              <section class="panel info-panel stack" id="files">
+                <h2>2. Файлы</h2>
+                <label class="upload-zone">
+                  <span aria-hidden="true" class="tile-icon lilac">ZIP</span>
+                  <b>Добавьте архив .zip</b>
+                  <small>До 50 МБ</small>
+                  <input accept=".zip,application/zip" name="archive" type="file" />
+                </label>
+                <label class="upload-zone">
+                  <span aria-hidden="true" class="tile-icon orange">▧</span>
+                  <b>Обложка и скриншоты</b>
+                  <small>До 8 изображений PNG, JPEG или GIF, до 5 МБ каждое</small>
+                  <input
+                    accept="image/png,image/jpeg,image/gif"
+                    multiple
+                    name="photos"
+                    type="file"
+                  />
+                </label>
+                <div class="split-fields">
+                  <label class="field">
+                    Ссылка на демо
+                    <input name="demo" placeholder="https://demo.example.kz" type="url" />
+                  </label>
+                  <label class="field">
+                    Документация
+                    <input name="docs" placeholder="https://docs.example.kz" type="url" />
+                  </label>
+                </div>
+              </section>
+              <section class="panel info-panel stack" id="compatibility">
+                <h2>3. Версия и совместимость</h2>
+                <div class="split-fields three">
+                  <label class="field">
+                    Версия
+                    <input maxlength="40" name="version" placeholder="2.4.1" type="text" />
+                  </label>
+                  <label class="field">
+                    CMS от
+                    <select name="cms">
+                      <optgroup label="WordPress">
+                        <option selected>6.4</option>
+                        <option>6.5</option>
+                        <option>6.6</option>
+                        <option>6.7</option>
+                      </optgroup>
+                      <optgroup label="Joomla">
+                        <option>4.4</option>
+                        <option>5.0</option>
+                        <option>5.2</option>
+                      </optgroup>
+                    </select>
+                  </label>
+                  <label class="field">
+                    PHP от
+                    <select name="php">
+                      <option selected>7.4</option>
+                      <option>8.1</option>
+                      <option>8.2</option>
+                      <option>8.3</option>
+                    </select>
+                  </label>
+                </div>
+                <div class="chips compat-options">
+                  <label>
+                    <input name="compat" type="checkbox" value="Gutenberg" />
+                    Gutenberg
+                  </label>
+                  <label>
+                    <input name="compat" type="checkbox" value="Elementor" />
+                    Elementor
+                  </label>
+                  <label>
+                    <input name="compat" type="checkbox" value="WooCommerce" />
+                    WooCommerce
+                  </label>
+                  <label>
+                    <input name="compat" type="checkbox" value="Мультисайт" />
+                    Мультисайт
+                  </label>
+                  <label>
+                    <input name="compat" type="checkbox" value="VirtueMart" />
+                    VirtueMart
+                  </label>
+                </div>
+              </section>
+              <section class="panel info-panel stack" id="price">
+                <h2>4. Цена и лицензии</h2>
+                <div class="standard-price">
+                  <div>
+                    <b>Обычная лицензия</b>
+                    <small>1 сайт · обязательная</small>
+                  </div>
+                  <label class="field">
+                    Цена, ₸
+                    <input
+                      inputmode="numeric"
+                      maxlength="12"
+                      name="price"
+                      placeholder="14 900"
+                      required
+                      type="text"
+                    />
+                  </label>
+                </div>
+                <label class="check-line">
+                  <input checked name="extended" type="checkbox" value="1" />
+                  Расширенная · до 5 сайтов
+                </label>
+                <label class="check-line">
+                  <input name="studio" type="checkbox" value="1" />
+                  Для студий · без ограничений
+                </label>
+              </section>
+              <section class="panel info-panel stack editor-submit">
+                <label class="check-line">
+                  <input name="agreed" type="checkbox" value="1" />
+                  Я автор кода или имею право его распространять и принимаю правила модерации.
+                </label>
+                <div class="actions">
+                  <button
+                    class="button secondary"
+                    formnovalidate
+                    name="action"
+                    type="submit"
+                    value="draft"
+                  >
+                    Сохранить черновик
+                  </button>
+                  <button class="button primary" name="action" type="submit" value="submit">
+                    Отправить на модерацию
+                  </button>
+                </div>
+              </section>
+            </form>
+            <aside aria-label="Предпросмотр и проверка товара" class="stack editor-side">
+              <section aria-label="Превью карточки" class="panel info-panel flow">
+                <small class="muted">Так карточку увидят в каталоге</small>
+                <div aria-hidden="true" class="cover lilac dark-cover">
+                  <div class="mock-window">
+                    <div class="mock-top">
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <span></span>
+                    </div>
+                    <div class="mock-body">
+                      <div>
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <span></span>
+                      </div>
+                      <div></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flow">
+                  <div class="chips"><span class="chip lilac">WordPress</span></div>
+                  <h3>Название товара</h3>
+                  <span class="small-text muted">от Демо-пользователь</span>
+                  <div class="spread">
+                    <span class="chip orange">Новинка</span>
+                    <b>— ₸</b>
+                  </div>
+                </div>
+              </section>
+              <section
+                aria-label="Готовность к модерации"
+                class="panel info-panel flow"
+                id="readiness"
+              >
+                <div class="spread">
+                  <h2>Готовность</h2>
+                  <small class="muted">0 из 7</small>
+                </div>
+                <progress aria-label="Готовность" max="100" value="0"></progress>
+                <ul class="readiness">
+                  <li>
+                    <span aria-hidden="true" class="neutral">•</span>
+                    Название не короче 5 символов
+                  </li>
+                  <li>
+                    <span aria-hidden="true" class="neutral">•</span>
+                    Архив загружен и распознан
+                  </li>
+                  <li>
+                    <span aria-hidden="true" class="neutral">•</span>
+                    Обложка и 2 скриншота
+                  </li>
+                  <li>
+                    <span aria-hidden="true" class="neutral">•</span>
+                    Краткое описание от 40 символов
+                  </li>
+                  <li>
+                    <span aria-hidden="true" class="neutral">•</span>
+                    Полное описание от 100 символов
+                  </li>
+                  <li>
+                    <span aria-hidden="true" class="neutral">•</span>
+                    Указана цена обычной лицензии
+                  </li>
+                  <li>
+                    <span aria-hidden="true" class="neutral">•</span>
+                    Принято соглашение автора
+                  </li>
+                </ul>
+              </section>
+            </aside>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

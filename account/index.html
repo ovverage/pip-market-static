@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Pip Market — маркетплейс плагинов, тем и расширений для WordPress и Joomla."
+      name="description"
+    />
+    <title>Настройки аккаунта — Pip Market</title>
+    <link href="../static/fonts.css" rel="stylesheet" />
+    <link href="../static/site.css" rel="stylesheet" />
+    <script defer src="../static/sticky-header.js"></script>
+
+    <script defer src="../static/app.js?v=3"></script>
+  </head>
+  <body data-page="account">
+    <a class="skip" href="#content">К содержанию</a>
+    <div class="site stack">
+      <header class="header panel">
+        <a aria-label="Pip Market — на главную" class="brand" href="../index.html">Pip Market</a>
+        <nav aria-label="Основное меню" class="top-nav">
+          <a href="../catalog/index.html">Каталог</a>
+          <a href="../catalog/index.html?platform=WordPress">WordPress</a>
+          <a href="../catalog/index.html?platform=Joomla">Joomla</a>
+          <a href="../author/index.html">Авторы</a>
+        </nav>
+        <form
+          action="../catalog/index.html"
+          aria-label="Поиск по каталогу"
+          class="top-search"
+          role="search"
+        >
+          <button aria-label="Найти" title="Найти" type="submit">
+            <img alt="" height="18" src="../static/search.svg" width="18" />
+          </button>
+          <input
+            aria-label="Поиск плагинов и тем"
+            maxlength="120"
+            name="q"
+            placeholder="Поиск плагинов и тем"
+            type="search"
+          />
+        </form>
+        <div class="header-actions">
+          <a
+            aria-label="Избранное"
+            class="icon-button"
+            href="../catalog/index.html?favorites=1"
+            title="Избранное"
+          >
+            <img alt="" height="20" src="../static/heart.svg" width="20" />
+          </a>
+          <a
+            aria-label="Корзина"
+            class="icon-button cart-icon"
+            href="../cart/index.html"
+            title="Корзина"
+          >
+            <img alt="" height="20" src="../static/cart.svg" width="20" />
+          </a>
+          <a class="button account" href="../seller/index.html">Демо-кабинет</a>
+          <a class="button primary sell" href="../seller/products/new/index.html">
+            <img alt="" height="18" src="../static/plus.svg" width="18" />
+            Продать товар
+          </a>
+        </div>
+      </header>
+      <main class="stack account-page" id="content">
+        <section class="panel section flow">
+          <nav aria-label="Хлебные крошки" class="breadcrumbs">
+            <a href="../seller/index.html">Кабинет</a>
+            <span>/</span>
+            <span>Настройки аккаунта</span>
+          </nav>
+          <h1>Настройки аккаунта</h1>
+        </section>
+        <div class="layout account-layout">
+          <section class="panel info-panel stack">
+            <h2>Основные данные</h2>
+            <form class="flow" data-demo-form="account">
+              <label class="field">
+                Имя
+                <input
+                  autocomplete="nickname"
+                  maxlength="60"
+                  minlength="2"
+                  name="name"
+                  required
+                  type="text"
+                  value="Демо-пользователь"
+                />
+              </label>
+              <label class="field">
+                Электронная почта
+                <input readonly type="email" value="demo@example.com" />
+              </label>
+              <p><span class="chip green">Почта подтверждена</span></p>
+              <div>
+                <button class="button primary" name="action" type="submit" value="name">
+                  Сохранить имя
+                </button>
+              </div>
+            </form>
+          </section>
+          <section class="panel info-panel stack" id="password">
+            <h2>Смена пароля</h2>
+
+            <p class="muted">
+              Пароли и настоящие аккаунты в статической демоверсии не используются.
+            </p>
+          </section>
+        </div>
+        <section class="panel info-panel stack">
+          <h2>Аккаунт</h2>
+          <div class="actions">
+            <a class="button secondary" href="../purchases/index.html">Мои покупки</a>
+            <a class="button secondary" href="../catalog/index.html?favorites=1">Избранное</a>
+            <form data-demo-form="logout">
+              <button class="button secondary" type="submit">Выйти</button>
+            </form>
+          </div>
+        </section>
+      </main>
+      <footer class="footer panel" id="support">
+        <div class="footer-columns">
+          <div class="flow">
+            <a class="brand" href="../index.html">Pip Market</a>
+            <p>Маркетплейс плагинов, тем и расширений для WordPress и Joomla.</p>
+            <a class="button primary" href="../seller/products/new/index.html">Стать автором</a>
+          </div>
+          <nav aria-label="Покупателям">
+            <b>Покупателям</b>
+            <a href="../catalog/index.html">Каталог</a>
+            <a href="../product/formflow/index.html#purchase">Как купить и выбрать лицензию</a>
+            <a href="../purchases/index.html">Мои покупки</a>
+          </nav>
+          <nav aria-label="Авторам">
+            <b>Авторам</b>
+            <a href="../seller/products/new/index.html">Как начать продавать</a>
+            <a href="../seller/products/new/index.html#readiness">Готовность к модерации</a>
+            <a href="../seller/index.html">Кабинет автора</a>
+          </nav>
+          <div class="flow">
+            <b>Связь</b>
+            <a href="mailto:support@plugo.kz">Написать в поддержку</a>
+            <span class="muted">Костанай, Казахстан</span>
+          </div>
+        </div>
+        <div class="footer-base"><small>© 2026 Pip Market</small></div>
+      </footer>
+    </div>
+  </body>
+</html>
